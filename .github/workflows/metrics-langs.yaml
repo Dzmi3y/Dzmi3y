@@ -16,7 +16,6 @@ jobs:
           # --- Базовый дизайн ---
           config_display: large
           config_padding: 0, 8 + 10%
-          config_order: languages
           
           # --- Плагин языков ---
           plugin_languages: yes
@@ -26,10 +25,7 @@ jobs:
           plugin_languages_details: percentage
           plugin_languages_threshold: 0%
           
-          # --- Магия дизайна ---
-          # 1. Скругленные края у полоски и красивый фон
-          plugin_languages_analysis_timeout: 15
-          # 2. Явные, контрастные цвета (Material Design + официальный Dart)
-          plugin_languages_colors: dart:#0175C2, javascript:#F7DF1E, typescript:#3178C6, csharp:#68217A, php:#777BB4
-          # 3. Индикаторы в виде аккуратных точек, а не квадратов
-          plugin_languages_aliases: JavaScript:JS, TypeScript:TS, C#:CSharp
+          # 0: JavaScript (желтый), 1: C# (фиолетовый), 2: TypeScript (синий), 3: Dart (голубой), 4: PHP (серо-фиолетовый)
+          plugin_languages_colors: 0:#F7DF1E, 1:#68217A, 2:#3178C6, 3:#0175C2, 4:#777BB4
+          
+          plugin_languages_aliases: JavaScript:JS, TypeScript:TS, CSharp:C#
